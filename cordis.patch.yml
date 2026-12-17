@@ -1,0 +1,10 @@
+- insert:
+    - id: pwsh-first
+      name: '@local/dsh-pwsh-first'
+      config:
+        guide: true
+        blockForeignShellTools: true
+        blockForeignShellCommands: true
+        checkRuntime: true
+        pwshPath: pwsh
+        extraText: ''

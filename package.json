@@ -1,0 +1,40 @@
+{
+  "name": "@local/dsh-pwsh-first",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Forces DSH agents to run shell commands through the pwsh tool (PowerShell 7) with concise prompt guidance and guards.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "powershell",
+    "pwsh",
+    "windows"
+  ],
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node selftest.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

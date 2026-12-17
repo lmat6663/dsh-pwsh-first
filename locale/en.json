@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PowerShell 7 first",
+    "description": "Forces every agent to run shell commands through the pwsh tool (PowerShell 7). Adds a compact pwsh-only rule section to the system prompt (about 150 tokens per request), rejects pwsh commands that start with cmd.exe, Windows PowerShell 5.1, bash, sh or wsl, and denies other shell tools. No extra tools, network or storage. Tune or disable it on the Plugins page; settings live in the pwsh-first row of the profile patch."
+  }
+}

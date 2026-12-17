@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "强制使用 PowerShell 7（pwsh）",
+    "description": "强制所有智能体只通过 pwsh 工具（PowerShell 7）执行命令：在系统提示中加入一段精简的 pwsh 规范（每次请求约增加 150 Token，由更少的命令失败重试抵消）；拒绝以 cmd.exe、Windows PowerShell 5.1、bash、sh 或 wsl 开头的 pwsh 命令；并拒绝其他 shell 工具。不新增工具、不联网、不存储数据。可在「插件」页停用，配置位于配置档补丁的 pwsh-first 行。"
+  }
+}

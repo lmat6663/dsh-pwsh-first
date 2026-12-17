@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="pfStroke" x1="7" y1="9" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C9AFF"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.5 10.5 16.5 18l-8 7.5" stroke="url(#pfStroke)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.5 25.75h7.5" stroke="url(#pfStroke)" stroke-width="3.4" stroke-linecap="round"/>
+</svg>
